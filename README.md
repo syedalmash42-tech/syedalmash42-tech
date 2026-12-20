@@ -9,6 +9,7 @@ I come from commerce, not computer science. I build simple, affordable tools tha
 | Project | What it does | Stack |
 |---|---|---|
 | [BolType](https://github.com/syedalmash42-tech/boltype) | Free Hinglish voice dictation for Windows — hold Ctrl+Win, speak, cleaned text lands at your cursor. Your own free Groq key, no word limit. | Electron · Groq Whisper |
+| [Excel Sales & Expense Dashboard](https://github.com/syedalmash42-tech/excel-sales-dashboard) | Professional Excel dashboard for a small business — 6 live KPI cards, sales vs expenses / profit trend / expense category charts, all formula-driven (Apr–Mar Indian FY, ₹ format). | Excel · Formulas · Charts |
 | [ShopTools by Sasuke](https://shoptoolsbysasuke.gumroad.com) | Pay-once, offline business tools — [BizCounter Pro](https://shoptoolsbysasuke.gumroad.com/l/bizcounter-pro) (billing, stock, khata, day-close) and [FreelanceDesk Pro](https://shoptoolsbysasuke.gumroad.com/l/freelancedesk-pro) (invoices, clients, payments). No monthly subscription. | HTML · Excel-style workflows |
 
 ## Skills
